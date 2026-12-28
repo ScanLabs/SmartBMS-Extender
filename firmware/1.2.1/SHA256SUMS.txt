@@ -1,0 +1,2 @@
+765e60d127b5e693c54104f78eb17eaa46a79d2c1b04d0d9b05e12c19b0db7ab  SmartBMS-Extender-node-1.2.1-factory.bin
+a8f49ddc567abb9088a506d3a8ac050f6dfc7b2e0028fc31096defe3fd937874  SmartBMS-Extender-node-1.2.1-ota.bin
