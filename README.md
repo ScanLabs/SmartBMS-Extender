@@ -8,7 +8,7 @@ Connect the board with a USB data cable, choose its type and press **Install**: 
 It is a complete installation and erases the settings.
 
 **All ScanLabs firmware and web installers:** [www.scanlabs.it/downloads](https://www.scanlabs.it/downloads/)<br>
-**Web sites:** [www.ScanLabs.it](https://www.scanlabs.it) - [SmartBMS.it](https://www.smartbms.it)
+**Web site:** [www.ScanLabs.it](https://www.scanlabs.it)
 <!-- release:end -->
 
 Extends the Bluetooth Low Energy range of your BMS, so you can check the battery tens of meters farther away.
